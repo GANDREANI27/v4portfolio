@@ -1,485 +1,509 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="fr" data-theme="dark">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>Gustave Andreani — Portfolio</title>
-  <meta name="description" content="Portfolio of Gustave Andreani — Front‑end Developer & Digital Product Designer." />
+  <meta name="description" content="Front-end Developer & Digital Product Designer — portfolio de Gustave Andreani." />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>✨</text></svg>">
 </head>
 <body>
-  <!-- Floating theme/lang controls -->
+
+  <!-- Toolbar -->
   <div class="toolbar">
-    <button class="btn icon magnetic" id="themeToggle" aria-label="Toggle theme" title="Theme">🌗</button>
-    <button class="btn icon magnetic" id="langToggle" aria-label="Toggle language" title="EN ⇄ FR">🌐</button>
+    <button id="themeToggle" class="btn icon ripple" aria-label="Toggle theme">🌓</button>
+    <button id="langToggle" class="btn ghost ripple" aria-label="Toggle language">FR / EN</button>
   </div>
 
-  <!-- Animated background accents -->
-  <div class="bg-blob bg-blob--one"></div>
-  <div class="bg-blob bg-blob--two"></div>
-
+  <!-- Header / Nav -->
   <header class="site-header">
     <nav class="nav container">
-      <a href="#" class="logo" aria-label="Home">
+      <a href="#hero" class="logo">
         <span class="logo__mark">GA</span>
-        <span class="logo__text" data-i18n="brand">Gustave&nbsp;Andreani</span>
+        <span>Gustave Andreani</span>
       </a>
       <ul class="nav__links">
-        <li><a href="#about" class="nav__link" data-i18n="nav.about">About</a></li>
-        <li><a href="#skills" class="nav__link" data-i18n="nav.skills">Skills</a></li>
-        <li><a href="#projects" class="nav__link" data-i18n="nav.projects">Projects</a></li>
-        <li><a href="#experience" class="nav__link" data-i18n="nav.experience">Experience</a></li>
-        <li><a href="#education" class="nav__link" data-i18n="nav.education">Education</a></li>
-        <li><a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a></li>
+        <li><a class="nav__link" href="#skills" data-i18n="nav.skills">Compétences</a></li>
+        <li><a class="nav__link" href="#projects" data-i18n="nav.projects">Projets</a></li>
+        <li><a class="nav__link" href="#pricing" data-i18n="nav.pricing">Tarifs</a></li>
+        <li><a class="nav__link" href="#experience" data-i18n="nav.experience">Expérience</a></li>
+        <li><a class="nav__link" href="#education" data-i18n="nav.education">Éducation</a></li>
+        <li><a class="nav__link" href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
     </nav>
-
-    <section class="hero container">
-      <div class="hero__copy reveal">
-        <h1 class="hero__title">
-          <span class="gradient-text">Gustave Andreani</span>
-        </h1>
-        <p class="hero__subtitle" data-i18n="title">Front‑end Developer & Digital Product Designer</p>
-        <p class="hero__bio" data-i18n="bio">
-          I design clean B2C websites with seamless animations for an elegant look while always listening to my clients desires.
-        </p>
-        <div class="hero__cta">
-          <a href="#projects" class="btn primary magnetic" data-i18n="cta.viewProjects">View Projects</a>
-          <a href="#contact" class="btn ghost magnetic" data-i18n="cta.contact">Contact Me</a>
-          <a href="#" class="btn text magnetic" data-i18n="cta.download">Download CV (PDF)</a>
-        </div>
-        <ul class="hero__chips">
-          <li class="chip">HTML</li>
-          <li class="chip">CSS</li>
-          <li class="chip">JavaScript</li>
-          <li class="chip">Figma</li>
-          <li class="chip">Procreate</li>
-        </ul>
-      </div>
-        <div class="hero__media reveal">
-          <div class="photo-card tilt" aria-label="Profile photo">
-            <div class="photo-card__frame">
-              <img src="images/gustave.png" alt="Gustave Andreani" class="profile-pic">
-            </div>
-            <!-- Decorative morphing blob -->
-          </div>
-        </div>
-      </div>
-    </section>
   </header>
 
-  <main>
-    <!-- About -->
-    <section id="about" class="section container">
-      <div class="section__head">
-        <h2 class="section__title" data-i18n="about.title">About</h2>
-        <p class="section__kicker" data-i18n="about.kicker">Crafting delightful, performant web experiences.</p>
-      </div>
-      <div class="grid two">
-        <p class="reveal" data-i18n="about.p1">
-          I focus on elegant interfaces with polished micro‑interactions. My work blends design sensibility with solid front‑end engineering to ship experiences that feel effortless.
-        </p>
-        <p class="reveal" data-i18n="about.p2">
-          Beyond code, I collaborate closely with clients to understand goals, prototype quickly, and iterate with care until the product feels just right.
-        </p>
-      </div>
-    </section>
+  <!-- Hero -->
+  <section id="hero" class="hero container">
+    <div class="hero__copy">
+      <h1 class="hero__title" data-i18n="hero.title">Front-end Developer & Digital Product Designer</h1>
+      <p class="hero__subtitle" data-i18n="hero.subtitle">Je conçois des sites B2C élégants avec des animations fluides, en écoutant vos besoins.</p>
 
-    <!-- Skills -->
-    <section id="skills" class="section container">
-      <div class="section__head">
-        <h2 class="section__title" data-i18n="skills.title">Skills</h2>
-        <p class="section__kicker" data-i18n="skills.kicker">Languages, tools, and strengths.</p>
+      <div class="hero__cta">
+        <a href="#projects" class="btn primary ripple" data-i18n="cta.viewWork">Voir mes projets</a>
+        <a href="#pricing" class="btn ghost ripple" data-i18n="cta.pricing">Voir les tarifs</a>
       </div>
 
-      <div class="skills reveal">
-        <div class="skill">
-          <h3>Front‑end</h3>
-          <ul class="tags">
-            <li>HTML</li><li>CSS (Grid/Flex, Animations)</li><li>JavaScript (ES6+)</li>
-          </ul>
+      <ul class="hero__chips">
+        <li class="chip">HTML</li>
+        <li class="chip">CSS</li>
+        <li class="chip">JS</li>
+        <li class="chip">Figma</li>
+        <li class="chip">Procreate</li>
+      </ul>
+    </div>
+
+    <div class="hero__media reveal">
+      <div class="photo-card">
+        <div class="photo-card__frame">
+          <!-- Remplace par ton image -->
+          <img src="images/gustave.png" alt="Gustave Andreani" class="profile-rect">
         </div>
-        <div class="skill">
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <div class="container">
+      <header class="section__head">
+        <h2 class="section__title" data-i18n="skills.title">Compétences</h2>
+        <p class="section__kicker" data-i18n="skills.kicker">Du prototype au site animé, prêt à convertir.</p>
+      </header>
+
+      <div class="skills grid three">
+        <article class="skill reveal">
+          <h3>Front-end</h3>
+          <p class="small">HTML, CSS (Grid/Flex), JS (ES6+), Accessibilité</p>
+          <ul class="tags">
+            <li>Responsive</li><li>Animations</li><li>Performance</li>
+          </ul>
+        </article>
+        <article class="skill reveal">
           <h3>Design</h3>
+          <p class="small">Wireframes, UI kits, Systèmes de design</p>
           <ul class="tags">
-            <li>Figma (Auto‑layout, Prototyping)</li><li>Procreate</li>
+            <li>Figma</li><li>Procreate</li><li>Protos interactifs</li>
           </ul>
-        </div>
-        <div class="skill">
-          <h3>Strengths</h3>
+        </article>
+        <article class="skill reveal">
+          <h3>Workflow</h3>
+          <p class="small">Composants réutilisables, bonnes pratiques, QA</p>
           <ul class="tags">
-            <li>Motion & Micro‑interactions</li><li>Responsive UI</li><li>Accessibility</li>
+            <li>SEO</li><li>Clean code</li><li>Docs</li>
           </ul>
-        </div>
+        </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Projects -->
-    <section id="projects" class="section container">
-      <div class="section__head">
-        <h2 class="section__title" data-i18n="projects.title">Projects</h2>
-        <p class="section__kicker" data-i18n="projects.kicker">Selected work & polished concepts.</p>
-      </div>
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <header class="section__head">
+        <h2 class="section__title" data-i18n="projects.title">Projets</h2>
+      </header>
 
-      <div class="projects grid three">
-        <!-- Placeholder Project 1 -->
-        <article class="card project tilt reveal">
-            <a href="aurora/aurora-index.html">
-        <div class="card__media">
-            <img src="aurora/images/aurora-homepage.png" alt="Aurora Boutique Homepage" />
-        </div>
+      <div class="grid three">
+        <!-- Aurora Boutique -->
+        <article class="card project reveal">
+          <div class="card__media">
+            <img src="aurora/images/aurora-homepage.png" alt="Aurora Boutique Homepage">
+          </div>
           <div class="card__body">
             <h3 class="card__title">Aurora Boutique</h3>
-            <p class="card__text" data-i18n="proj.1.desc">
-              Elegant e‑commerce concept with buttery page transitions and scroll‑linked motion.
-            </p>
-            <a href="#" class="btn text magnetic" data-i18n="proj.view">View Case Study</a>
+            <p class="card__text" data-i18n="projects.aurora.text">E-commerce minimal pour prêt-à-porter féminin, avec carrousel plein écran et animations.</p>
+            <a href="aurora-index.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
           </div>
-          </a>
         </article>
 
-        <!-- Placeholder Project 2 -->
-        <article class="card project tilt reveal">
-          <a href="tempo_fitness/tempo-fitness.html">
+        <!-- Tempo Fitness -->
+        <article class="card project reveal">
           <div class="card__media">
-            <img src="tempo_fitness/images/tempo-homepage.png" alt="Tempo Fitness Homepage" />
+            <img src="tempo_fitness/images/tempo-homepage.png" alt="Tempo Fitness Mockup">
           </div>
           <div class="card__body">
             <h3 class="card__title">Tempo Fitness</h3>
-            <p class="card__text" data-i18n="proj.2.desc">
-              High‑energy landing with kinetic typography and layered parallax hero.
-            </p>
-            <a href="#" class="btn text magnetic" data-i18n="proj.view">View Case Study</a>
+            <p class="card__text" data-i18n="projects.tempo.text">Site de club (bleu électrique), planning hebdo et offres d’adhésion.</p>
+            <a href="tempo-fitness.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
           </div>
-          </a>
         </article>
 
-        <!-- Placeholder Project 3 -->
-        <article class="card project tilt reveal">
-          <a href="voyageur_stays/index.html">
+        <!-- Voyageur Stays -->
+        <article class="card project reveal">
           <div class="card__media">
-            <img src="voyageur_stays/images/homepage_voyageur.png" alt="Voyageur Stays Homepage" />
+            <img src="voyageur_stays/images/homepage_voyageur.png" alt="Voyageur Stays" />
           </div>
           <div class="card__body">
             <h3 class="card__title">Voyageur Stays</h3>
-            <p class="card__text" data-i18n="proj.3.desc">
-              Travel mini‑site with fluid cards, image reveals, and a map‑driven gallery.
-            </p>
-            <a href="#" class="btn text magnetic" data-i18n="proj.view">View Case Study</a>
+            <p class="card__text" data-i18n="projects.voyageur.text">Agence de voyages luxe, héros carrousel + formulaire d’inquiry.</p>
+            <a href="voyageur-stays.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
           </div>
-          </a>
+        </article>
+        <article class="card project reveal">
+          <div class="card__media">
+            <img src="iSave/isave_homepage.png" alt="iSave" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">iSave</h3>
+            <p class="card__text">Association de Secourisme</p>
+            <a href="iSave/index.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
+          </div>
+        </article>
+        <article class="card project reveal">
+          <div class="card__media">
+            <img src="tetatetes/tetatetes_homepage.png" alt="tetatetes" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Tetatetes</h3>
+            <p class="card__text">DJs - Lille</p>
+            <a href="tetatetes/index.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
+          </div>
+        </article>
+        <article class="card project reveal">
+          <div class="card__media">
+            <img src="Blizz'Art/blizzart_homepage.png" alt="Blizz'Art" />
+          </div>
+          <div class="card__body">
+            <h3 class="card__title">Blizz'Art</h3>
+            <p class="card__text">Association d'artistes organisant des concerts</p>
+            <a href="Blizz'Art/index.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
+          </div>
         </article>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Experience -->
-    <section id="experience" class="section container">
-      <div class="section__head">
-        <h2 class="section__title" data-i18n="exp.title">Experience</h2>
-        <p class="section__kicker" data-i18n="exp.kicker">Hands‑on roles & responsibilities.</p>
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <header class="section__head">
+        <h2 class="section__title" data-i18n="pricing.title">Tarifs</h2>
+        <p class="section__kicker" data-i18n="pricing.kicker">Des offres claires, adaptées à votre projet.</p>
+      </header>
+
+      <div class="pricing-grid">
+        <!-- Vitrine -->
+        <article class="price-card reveal">
+          <div class="badge" data-i18n="pricing.basic.badge">Idéal pour débuter</div>
+          <h3 class="price-title" data-i18n="pricing.basic.title">Site vitrine</h3>
+          <p class="price" data-i18n="pricing.basic.price">400–900 €</p>
+          <ul class="features">
+            <li data-i18n="pricing.basic.f1">1–3 pages</li>
+            <li data-i18n="pricing.basic.f2">Design personnalisé</li>
+            <li data-i18n="pricing.basic.f3">Responsive & animations</li>
+            <li data-i18n="pricing.basic.f4">Formulaire de contact</li>
+            <li data-i18n="pricing.basic.f5">Livraison rapide</li>
+          </ul>
+          <a href="#contact" class="btn primary ripple" data-i18n="pricing.cta">Demander un devis</a>
+        </article>
+
+        <!-- Intermédiaire -->
+        <article class="price-card highlight reveal">
+          <div class="badge" data-i18n="pricing.std.badge">Populaire</div>
+          <h3 class="price-title" data-i18n="pricing.std.title">Site dynamique</h3>
+          <p class="price" data-i18n="pricing.std.price">900–1 600 €</p>
+          <ul class="features">
+            <li data-i18n="pricing.std.f1">Carrousels, galeries, effets</li>
+            <li data-i18n="pricing.std.f2">Pages supplémentaires</li>
+            <li data-i18n="pricing.std.f3">Optimisation performance</li>
+            <li data-i18n="pricing.std.f4">SEO de base</li>
+            <li data-i18n="pricing.std.f5">Support à la mise en ligne</li>
+          </ul>
+          <a href="#contact" class="btn primary ripple" data-i18n="pricing.cta">Demander un devis</a>
+        </article>
+
+        <!-- E-commerce -->
+        <article class="price-card reveal">
+          <div class="badge" data-i18n="pricing.pro.badge">Marques & boutiques</div>
+          <h3 class="price-title" data-i18n="pricing.pro.title">E-commerce</h3>
+          <p class="price" data-i18n="pricing.pro.price">1 800–3 500 €+</p>
+          <ul class="features">
+            <li data-i18n="pricing.pro.f1">Catalogue & fiches produits</li>
+            <li data-i18n="pricing.pro.f2">Style premium & motion</li>
+            <li data-i18n="pricing.pro.f3">Tunnel de contact/commande</li>
+            <li data-i18n="pricing.pro.f4">Intégration CMS/Shopify (option)</li>
+            <li data-i18n="pricing.pro.f5">Formation prise en main</li>
+          </ul>
+          <a href="#contact" class="btn primary ripple" data-i18n="pricing.cta">Demander un devis</a>
+        </article>
+
+        <!-- Maintenance -->
+        <article class="price-card reveal">
+          <div class="badge" data-i18n="pricing.maint.badge">Option</div>
+          <h3 class="price-title" data-i18n="pricing.maint.title">Maintenance</h3>
+          <p class="price" data-i18n="pricing.maint.price">50–100 €/mois</p>
+          <ul class="features">
+            <li data-i18n="pricing.maint.f1">Mises à jour & sauvegardes</li>
+            <li data-i18n="pricing.maint.f2">Corrections mineures</li>
+            <li data-i18n="pricing.maint.f3">Suivi performance</li>
+            <li data-i18n="pricing.maint.f4">Aide contenu</li>
+          </ul>
+          <a href="#contact" class="btn ghost ripple" data-i18n="pricing.contact">Parler du besoin</a>
+        </article>
       </div>
 
-      <ol class="timeline reveal">
-        <li class="timeline__item">
-          <div class="timeline__dot"></div>
-          <div class="timeline__card">
-            <h3>SDEL (VINCI)</h3>
-            <p class="meta" data-i18n="exp.sdel.meta">Technician — 1 month</p>
-            <p class="desc" data-i18n="exp.sdel.desc">Supported technical operations within a VINCI subsidiary.</p>
-          </div>
-        </li>
-        <li class="timeline__item">
-          <div class="timeline__dot"></div>
-          <div class="timeline__card">
-            <h3>Hexacath</h3>
-            <p class="meta" data-i18n="exp.hexa.meta">Technician — 2 weeks</p>
-            <p class="desc" data-i18n="exp.hexa.desc">Contributed to short‑term technical tasks in a medical context.</p>
-          </div>
-        </li>
-        <li class="timeline__item">
-          <div class="timeline__dot"></div>
-          <div class="timeline__card">
-            <h3>Angel Eyes</h3>
-            <p class="meta" data-i18n="exp.angel.meta">Web Developer — 2 weeks</p>
-            <p class="desc" data-i18n="exp.angel.desc">Built and refined web components and interactions.</p>
-          </div>
-        </li>
-      </ol>
-    </section>
+      <p class="small muted center reveal" data-i18n="pricing.note">Tarifs indicatifs — un devis précis est établi selon la complexité, le contenu et les délais.</p>
+    </div>
+  </section>
 
-    <!-- Education -->
-    <section id="education" class="section container">
-      <div class="section__head">
-        <h2 class="section__title" data-i18n="edu.title">Education</h2>
-        <p class="section__kicker" data-i18n="edu.kicker">Curriculum & certifications.</p>
-      </div>
+  <!-- Experience -->
+  <section id="experience" class="section">
+    <div class="container">
+      <header class="section__head">
+        <h2 class="section__title" data-i18n="exp.title">Expérience</h2>
+        <p class="section__kicker" data-i18n="exp.kicker">Stages & missions</p>
+      </header>
 
-      <div class="grid two reveal">
-        <div class="edu">
-          <h3 data-i18n="edu.bfi">International Baccalaureate (BFI)</h3>
+      <ul class="timeline">
+        <li class="timeline__item reveal">
+          <span class="timeline__dot"></span>
+          <div class="timeline__card">
+            <h3>Technicien — SDEL (VINCI)</h3>
+            <p class="meta">1 mois</p>
+            <p class="desc">Support technique et coordination.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__dot"></span>
+          <div class="timeline__card">
+            <h3>Technicien — Hexacath</h3>
+            <p class="meta">2 semaines</p>
+            <p class="desc">Assistance et suivi opérationnel.</p>
+          </div>
+        </li>
+        <li class="timeline__item reveal">
+          <span class="timeline__dot"></span>
+          <div class="timeline__card">
+            <h3>Développeur web — Angel Eyes</h3>
+            <p class="meta">2 semaines</p>
+            <p class="desc">Intégration front & micro-interactions.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section">
+    <div class="container">
+      <header class="section__head">
+        <h2 class="section__title" data-i18n="edu.title">Éducation</h2>
+        <p class="section__kicker" data-i18n="edu.kicker">Parcours & certifications</p>
+      </header>
+
+      <div class="grid two">
+        <div class="edu reveal">
+          <h3>International Baccalauréat (BFI)</h3>
           <ul class="list">
-            <li data-i18n="edu.apLang">AP Language & Literature</li>
-            <li data-i18n="edu.apGeo">AP Human Geography</li>
+            <li>AP Langage & Littérature</li>
+            <li>AP Human Geography</li>
           </ul>
         </div>
-        <div class="edu">
-          <h3 data-i18n="edu.tests">Language Tests</h3>
+        <div class="edu reveal">
+          <h3>Langues & Tests</h3>
           <ul class="list">
-            <li data-i18n="edu.cam">Cambridge Test</li>
-            <li data-i18n="edu.ielts">IELTS</li>
-            <li data-i18n="edu.itB1">Italian — B1</li>
+            <li>Cambridge Test</li>
+            <li>IELTS</li>
+            <li>Italien B1</li>
           </ul>
         </div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Contact -->
-    <section id="contact" class="section container">
-      <div class="section__head">
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container grid two contact">
+      <div class="contact__panel reveal">
         <h2 class="section__title" data-i18n="contact.title">Contact</h2>
-        <p class="section__kicker" data-i18n="contact.kicker">Let’s build something great.</p>
+        <ul class="contact__list">
+          <li><a href="mailto:gustave.andreani@gmail.com">gustave.andreani@gmail.com</a></li>
+          <li><a href="tel:+33637612786">06 37 61 27 86</a></li>
+          <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+        <p class="small" data-i18n="contact.note">A votre disposition, a n'importe quelle heure, n'importe quel jour.</p>
       </div>
 
-      <div class="contact grid two reveal">
-        <div class="contact__panel">
-          <h3 data-i18n="contact.sayHi">Say hi</h3>
-          <ul class="contact__list">
-            <li><a href="tel:+33637612786">📞 06 37 61 27 86</a></li>
-            <li><a href="mailto:gustave.andreani@gmail.com">✉️ gustave.andreani@gmail.com</a></li>
-            <li><a href="#" target="_blank" rel="noreferrer noopener">in/your-linkedin</a></li>
-          </ul>
-          <p class="small" data-i18n="contact.note">I usually reply within 24 hours.</p>
+      <form class="form reveal" onsubmit="event.preventDefault()">
+        <div class="field">
+          <label for="name" class="small" data-i18n="form.name">Nom</label>
+          <input id="name" type="text" placeholder="Votre nom" required />
         </div>
-        <form class="form" onsubmit="event.preventDefault(); alert(currentLang==='fr' ? 'Message envoyé ! (démo)' : 'Message sent! (demo)');">
-          <div class="field">
-            <label for="name" data-i18n="form.name">Your name</label>
-            <input id="name" type="text" placeholder="Jane Doe" required />
-          </div>
-          <div class="field">
-            <label for="email" data-i18n="form.email">Email</label>
-            <input id="email" type="email" placeholder="you@example.com" required />
-          </div>
-          <div class="field">
-            <label for="message" data-i18n="form.message">Message</label>
-            <textarea id="message" rows="5" placeholder="Tell me about your project…" required></textarea>
-          </div>
-          <button class="btn primary magnetic" type="submit" data-i18n="form.send">Send Message</button>
-        </form>
-      </div>
-    </section>
-  </main>
+        <div class="field">
+          <label for="email" class="small">Email</label>
+          <input id="email" type="email" placeholder="adresse@mail.com" required />
+        </div>
+        <div class="field">
+          <label for="msg" class="small" data-i18n="form.message">Message</label>
+          <textarea id="msg" rows="5" placeholder="Votre message"></textarea>
+        </div>
+        <button class="btn primary ripple" type="submit" data-i18n="form.send">Envoyer</button>
+      </form>
+    </div>
+  </section>
 
-  <footer class="site-footer container">
-    <p>© <span id="year"></span> <span class="nowrap">Gustave Andreani</span> · <span data-i18n="footer.rights">All rights reserved.</span></p>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p class="small">© <span id="y"></span> Gustave Andreani</p>
+    </div>
   </footer>
 
-  <!-- ====== Inline Scripts (theme, i18n, animations) ====== -->
+  <!-- Scripts -->
   <script>
-    // ========= i18n strings =========
-    const STRINGS = {
-      en: {
-        brand: "Gustave Andreani",
-        "nav.about": "About",
-        "nav.skills": "Skills",
-        "nav.projects": "Projects",
-        "nav.experience": "Experience",
-        "nav.education": "Education",
-        "nav.contact": "Contact",
-        title: "Front‑end Developer & Digital Product Designer",
-        bio: "I design clean B2C websites with seamless animations for an elegant look while always listening to my clients desires.",
-        "cta.viewProjects": "View Projects",
-        "cta.contact": "Contact Me",
-        "cta.download": "Download CV (PDF)",
-        "about.title": "About",
-        "about.kicker": "Crafting delightful, performant web experiences.",
-        "about.p1": "I focus on elegant interfaces with polished micro‑interactions. My work blends design sensibility with solid front‑end engineering to ship experiences that feel effortless.",
-        "about.p2": "Beyond code, I collaborate closely with clients to understand goals, prototype quickly, and iterate with care until the product feels just right.",
-        "skills.title": "Skills",
-        "skills.kicker": "Languages, tools, and strengths.",
-        "projects.title": "Projects",
-        "projects.kicker": "Selected work & polished concepts.",
-        "proj.view": "View Case Study",
-        "proj.1.desc": "Elegant e‑commerce concept with buttery page transitions and scroll‑linked motion.",
-        "proj.2.desc": "High‑energy landing with kinetic typography and layered parallax hero.",
-        "proj.3.desc": "Travel mini‑site with fluid cards, image reveals, and a map‑driven gallery.",
-        "exp.title": "Experience",
-        "exp.kicker": "Hands‑on roles & responsibilities.",
-        "exp.sdel.meta": "Technician — 1 month",
-        "exp.sdel.desc": "Supported technical operations within a VINCI subsidiary.",
-        "exp.hexa.meta": "Technician — 2 weeks",
-        "exp.hexa.desc": "Contributed to short‑term technical tasks in a medical context.",
-        "exp.angel.meta": "Web Developer — 2 weeks",
-        "exp.angel.desc": "Built and refined web components and interactions.",
-        "edu.title": "Education",
-        "edu.kicker": "Curriculum & certifications.",
-        "edu.bfi": "International Baccalaureate (BFI)",
-        "edu.apLang": "AP Language & Literature",
-        "edu.apGeo": "AP Human Geography",
-        "edu.tests": "Language Tests",
-        "edu.cam": "Cambridge Test",
-        "edu.ielts": "IELTS",
-        "edu.itB1": "Italian — B1",
-        "contact.title": "Contact",
-        "contact.kicker": "Let’s build something great.",
-        "contact.sayHi": "Say hi",
-        "contact.note": "I usually reply within 24 hours.",
-        "form.name": "Your name",
-        "form.email": "Email",
-        "form.message": "Message",
-        "form.send": "Send Message",
-        "footer.rights": "All rights reserved."
-      },
+    // Year
+    document.getElementById('y').textContent = new Date().getFullYear();
+
+    // Reveal on scroll
+    const io = new IntersectionObserver((entries)=> {
+      entries.forEach(en => { if (en.isIntersecting) en.target.classList.add('in'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    // Theme toggle (dark/light)
+    const themeBtn = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    const savedTheme = localStorage.getItem('theme');
+    if (savedTheme) root.setAttribute('data-theme', savedTheme);
+    themeBtn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    });
+
+    // i18n strings
+    const I18N = {
       fr: {
-        brand: "Gustave Andreani",
-        "nav.about": "À propos",
-        "nav.skills": "Compétences",
-        "nav.projects": "Projets",
-        "nav.experience": "Expérience",
-        "nav.education": "Éducation",
-        "nav.contact": "Contact",
-        title: "Développeur Front‑end & Designer de Produits Digitaux",
-        bio: "Je conçois des sites B2C épurés avec des animations fluides pour un rendu élégant, tout en restant à l’écoute des souhaits de mes clients.",
-        "cta.viewProjects": "Voir les projets",
-        "cta.contact": "Me contacter",
-        "cta.download": "Télécharger le CV (PDF)",
-        "about.title": "À propos",
-        "about.kicker": "Créer des expériences web performantes et agréables.",
-        "about.p1": "Je conçois des interfaces élégantes avec des micro‑interactions soignées, en alliant sens du design et exigence technique.",
-        "about.p2": "Au‑delà du code, je collabore avec les clients pour comprendre les objectifs, prototyper vite et itérer jusqu’au bon ressenti.",
-        "skills.title": "Compétences",
-        "skills.kicker": "Langages, outils et atouts.",
-        "projects.title": "Projets",
-        "projects.kicker": "Travaux choisis & concepts aboutis.",
-        "proj.view": "Voir l’étude de cas",
-        "proj.1.desc": "Concept e‑commerce élégant avec transitions fluides et mouvement synchronisé au scroll.",
-        "proj.2.desc": "Landing énergique avec typographie cinétique et héros en parallax.",
-        "proj.3.desc": "Mini‑site voyage avec cartes fluides, révélations d’images et galerie pilotée par carte.",
-        "exp.title": "Expérience",
-        "exp.kicker": "Rôles et responsabilités.",
-        "exp.sdel.meta": "Technicien — 1 mois",
-        "exp.sdel.desc": "Soutien aux opérations techniques au sein d’une filiale de VINCI.",
-        "exp.hexa.meta": "Technicien — 2 semaines",
-        "exp.hexa.desc": "Contribution à des missions techniques courtes en contexte médical.",
-        "exp.angel.meta": "Développeur Web — 2 semaines",
-        "exp.angel.desc": "Construction et amélioration de composants et interactions web.",
-        "edu.title": "Éducation",
-        "edu.kicker": "Parcours & certifications.",
-        "edu.bfi": "Baccalauréat Français International (BFI)",
-        "edu.apLang": "AP Langue & Littérature",
-        "edu.apGeo": "AP Géographie Humaine",
-        "edu.tests": "Tests de langue",
-        "edu.cam": "Test Cambridge",
-        "edu.ielts": "IELTS",
-        "edu.itB1": "Italien — B1",
-        "contact.title": "Contact",
-        "contact.kicker": "Construisons quelque chose de fort.",
-        "contact.sayHi": "Dites bonjour",
-        "contact.note": "Je réponds généralement sous 24h.",
-        "form.name": "Votre nom",
-        "form.email": "E‑mail",
-        "form.message": "Message",
-        "form.send": "Envoyer",
-        "footer.rights": "Tous droits réservés."
+        "nav.skills":"Compétences","nav.projects":"Projets","nav.pricing":"Tarifs","nav.experience":"Expérience","nav.education":"Éducation","nav.contact":"Contact",
+        "hero.title":"Front-end Developer & Digital Product Designer",
+        "hero.subtitle":"Je conçois des sites B2C élégants avec des animations fluides, en écoutant vos besoins.",
+        "cta.viewWork":"Voir mes projets","cta.contact":"Me contacter","cta.pricing":"Voir les tarifs",
+        "skills.title":"Compétences","skills.kicker":"Du prototype au site animé, prêt à convertir.",
+        "projects.title":"Projets","projects.kicker":"Une sélection cohérente, animée et élégante.",
+        "projects.aurora.text":"E-commerce minimal pour prêt-à-porter féminin, avec carrousel plein écran et animations.",
+        "projects.tempo.text":"Site de club (bleu électrique), planning hebdo et offres d’adhésion.",
+        "projects.voyageur.text":"Agence de voyages luxe, héros carrousel + formulaire d’inquiry.",
+        "projects.view":"Voir",
+
+        "pricing.title":"Tarifs","pricing.kicker":"Des offres claires, adaptées à votre projet.",
+        "pricing.basic.badge":"Idéal pour débuter","pricing.basic.title":"Site vitrine","pricing.basic.price":"400–900 €",
+        "pricing.basic.f1":"1–3 pages","pricing.basic.f2":"Design personnalisé","pricing.basic.f3":"Responsive & animations","pricing.basic.f4":"Formulaire de contact","pricing.basic.f5":"Livraison rapide",
+
+        "pricing.std.badge":"Populaire","pricing.std.title":"Site dynamique","pricing.std.price":"900–1 600 €",
+        "pricing.std.f1":"Carrousels, galeries, effets","pricing.std.f2":"Pages supplémentaires","pricing.std.f3":"Optimisation performance","pricing.std.f4":"SEO de base","pricing.std.f5":"Support à la mise en ligne",
+
+        "pricing.pro.badge":"Marques & boutiques","pricing.pro.title":"E-commerce","pricing.pro.price":"1 800–3 500 €+",
+        "pricing.pro.f1":"Catalogue & fiches produits","pricing.pro.f2":"Style premium & motion","pricing.pro.f3":"Tunnel de contact/commande","pricing.pro.f4":"Intégration CMS/Shopify (option)","pricing.pro.f5":"Formation prise en main",
+
+        "pricing.maint.badge":"Option","pricing.maint.title":"Maintenance","pricing.maint.price":"50–100 €/mois",
+        "pricing.maint.f1":"Mises à jour & sauvegardes","pricing.maint.f2":"Corrections mineures","pricing.maint.f3":"Suivi performance","pricing.maint.f4":"Aide contenu",
+
+        "pricing.cta":"Demander un devis","pricing.contact":"Parler du besoin",
+        "pricing.note":"Tarifs indicatifs — un devis précis est établi selon la complexité, le contenu et les délais.",
+
+        "exp.title":"Expérience","exp.kicker":"Stages & missions",
+        "edu.title":"Éducation","edu.kicker":"Parcours & certifications",
+        "contact.title":"Contact","contact.note":"A votre disposition, a n'importe quelle heure, n'importe quel jour.",
+        "form.name":"Nom","form.message":"Message","form.send":"Envoyer"
+      },
+      en: {
+        "nav.skills":"Skills","nav.projects":"Projects","nav.pricing":"Pricing","nav.experience":"Experience","nav.education":"Education","nav.contact":"Contact",
+        "hero.title":"Front-end Developer & Digital Product Designer",
+        "hero.subtitle":"I craft elegant B2C websites with seamless motion, always listening to client needs.",
+        "cta.viewWork":"View Work","cta.contact":"Contact Me","cta.pricing":"View Pricing",
+        "skills.title":"Skills","skills.kicker":"From prototype to animated site, built to convert.",
+        "projects.title":"Projects","projects.kicker":"A cohesive, animated, elegant selection.",
+        "projects.aurora.text":"Minimal womenswear e-commerce with full-bleed carousel and motion.",
+        "projects.tempo.text":"Energetic club site (electric blue), weekly schedule and memberships.",
+        "projects.voyageur.text":"Luxury travel agency with hero carousel and inquiry form.",
+        "projects.view":"View",
+
+        "pricing.title":"Pricing","pricing.kicker":"Clear packages tailored to your project.",
+        "pricing.basic.badge":"Great to start","pricing.basic.title":"Showcase site","pricing.basic.price":"€400–€900",
+        "pricing.basic.f1":"1–3 pages","pricing.basic.f2":"Custom design","pricing.basic.f3":"Responsive & animations","pricing.basic.f4":"Contact form","pricing.basic.f5":"Fast delivery",
+
+        "pricing.std.badge":"Popular","pricing.std.title":"Dynamic site","pricing.std.price":"€900–€1,600",
+        "pricing.std.f1":"Carousels, galleries, effects","pricing.std.f2":"Extra pages","pricing.std.f3":"Performance optimization","pricing.std.f4":"Basic SEO","pricing.std.f5":"Launch support",
+
+        "pricing.pro.badge":"Brands & shops","pricing.pro.title":"E-commerce","pricing.pro.price":"€1,800–€3,500+",
+        "pricing.pro.f1":"Catalog & product pages","pricing.pro.f2":"Premium style & motion","pricing.pro.f3":"Contact / order flow","pricing.pro.f4":"CMS/Shopify integration (option)","pricing.pro.f5":"Handover training",
+
+        "pricing.maint.badge":"Add-on","pricing.maint.title":"Maintenance","pricing.maint.price":"€50–€100 /mo",
+        "pricing.maint.f1":"Updates & backups","pricing.maint.f2":"Minor fixes","pricing.maint.f3":"Performance watch","pricing.maint.f4":"Content help",
+
+        "pricing.cta":"Request a quote","pricing.contact":"Discuss needs",
+        "pricing.note":"Indicative ranges — final quote depends on complexity, content and timeline.",
+
+        "exp.title":"Experience","exp.kicker":"Internships & missions",
+        "edu.title":"Education","edu.kicker":"Path & certifications",
+        "contact.title":"Contact","contact.note":"Available at anytime, any day.",
+        "form.name":"Name","form.message":"Message","form.send":"Send"
       }
     };
 
-    let currentLang = (localStorage.getItem('lang') || 'en');
-    const htmlEl = document.documentElement;
-
-    function applyLang(lang) {
-      currentLang = lang;
+    // Language toggle
+    const langBtn = document.getElementById('langToggle');
+    const setLang = (lang) => {
+      document.documentElement.lang = lang === 'en' ? 'en' : 'fr';
+      document.querySelectorAll('[data-i18n]').forEach(node => {
+        const key = node.getAttribute('data-i18n');
+        if (I18N[lang][key]) node.textContent = I18N[lang][key];
+      });
       localStorage.setItem('lang', lang);
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        const str = STRINGS[lang][key];
-        if (typeof str === 'string') {
-          // Preserve spacing inside links/buttons
-          if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') return;
-          el.innerHTML = str;
-        }
-      });
-      document.body.setAttribute('lang', lang);
-    }
+    };
+    const savedLang = localStorage.getItem('lang') || 'fr';
+    setLang(savedLang);
+    langBtn.addEventListener('click', () => {
+      const next = (document.documentElement.lang === 'fr') ? 'en' : 'fr';
+      setLang(next);
+    });
 
-    // ========= Theme toggle =========
-    function setTheme(theme) {
-      document.documentElement.setAttribute('data-theme', theme);
-      localStorage.setItem('theme', theme);
-    }
-    const savedTheme = localStorage.getItem('theme') || 'light';
-    setTheme(savedTheme);
+    // Smooth scroll with sticky header offset + active link highlight
+    (function smoothScrollNav(){
+      const header = document.querySelector('.site-header .nav');
+      const links  = document.querySelectorAll('.nav__links a[href^="#"]');
 
-    // ========= Helpers =========
-    const $ = sel => document.querySelector(sel);
-    const $$ = sel => document.querySelectorAll(sel);
-
-    // ========= Magnetic buttons =========
-    function makeMagnetic(el) {
-      const strength = 20;
-      el.addEventListener('mousemove', (e) => {
-        const rect = el.getBoundingClientRect();
-        const dx = e.clientX - (rect.left + rect.width / 2);
-        const dy = e.clientY - (rect.top + rect.height / 2);
-        el.style.transform = `translate(${dx/rect.width*strength}px, ${dy/rect.height*strength}px)`;
-      });
-      el.addEventListener('mouseleave', () => {
-        el.style.transform = 'translate(0,0)';
-      });
-    }
-    $$('.magnetic').forEach(makeMagnetic);
-
-    // ========= Tilt cards =========
-    function makeTilt(el) {
-      const max = 10;
-      el.addEventListener('mousemove', e => {
-        const r = el.getBoundingClientRect();
-        const px = (e.clientX - r.left) / r.width - 0.5;
-        const py = (e.clientY - r.top) / r.height - 0.5;
-        el.style.transform = `rotateX(${ -py * max }deg) rotateY(${ px * max }deg) translateZ(0)`;
-      });
-      el.addEventListener('mouseleave', () => {
-        el.style.transform = 'rotateX(0) rotateY(0)';
-      });
-    }
-    $$('.tilt').forEach(makeTilt);
-
-    // ========= Scroll reveal =========
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) entry.target.classList.add('in');
-      });
-    }, { threshold: 0.15 });
-    $$('.reveal').forEach(el => io.observe(el));
-
-    // ========= Morphing blob (hero) =========
-    const morph = $('#morph');
-    if (morph) {
-      let t = 0;
-      function animate() {
-        t += 0.02;
-        const scale = 1 + Math.sin(t) * 0.02;
-        morph.setAttribute('transform', `scale(${scale})`);
-        requestAnimationFrame(animate);
+      function getOffsetTop(target) {
+        const headerH = header?.offsetHeight || 0;
+        const rect = target.getBoundingClientRect();
+        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        return rect.top + scrollTop - (headerH + 12);
       }
-      animate();
-    }
 
-    // ========= Controls & init =========
-    $('#themeToggle').addEventListener('click', () => {
-      const next = document.documentElement.getAttribute('data-theme') === 'light' ? 'dark' : 'light';
-      setTheme(next);
+      links.forEach(a => {
+        a.addEventListener('click', (e) => {
+          e.preventDefault();
+          const id = a.getAttribute('href').slice(1);
+          const target = document.getElementById(id);
+          if (!target) return;
+          window.scrollTo({ top: getOffsetTop(target), behavior: 'smooth' });
+        });
+      });
+
+      const sections = [...document.querySelectorAll('section[id]')];
+      const spy = () => {
+        const y = window.scrollY + (header?.offsetHeight || 0) + 40;
+        let current = sections[0]?.id;
+        sections.forEach(s => { if (y >= s.offsetTop) current = s.id; });
+        links.forEach(l => {
+          const on = l.getAttribute('href') === `#${current}`;
+          l.classList.toggle('is-active', on);
+        });
+      };
+      spy();
+      window.addEventListener('scroll', spy, { passive: true });
+    })();
+
+    // Ripple origin on click (for .btn.ripple)
+    document.querySelectorAll('.btn.ripple').forEach(b=>{
+      b.addEventListener('pointerdown', (e)=>{
+        const r = b.getBoundingClientRect();
+        b.style.setProperty('--rx', (e.clientX - r.left) + 'px');
+        b.style.setProperty('--ry', (e.clientY - r.top) + 'px');
+      });
     });
-
-    $('#langToggle').addEventListener('click', () => {
-      applyLang(currentLang === 'en' ? 'fr' : 'en');
-    });
-
-    // Year
-    $('#year').textContent = new Date().getFullYear();
-
-    // Init language
-    applyLang(currentLang);
   </script>
 </body>
 </html>
