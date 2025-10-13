@@ -10,7 +10,7 @@
 </head>
 <body>
 
-  <!-- Toolbar -->
+  <!-- Toolbar (reste au-dessus du menu mobile) -->
   <div class="toolbar">
     <button id="themeToggle" class="btn icon ripple" aria-label="Toggle theme">🌓</button>
     <button id="langToggle" class="btn ghost ripple" aria-label="Toggle language">FR / EN</button>
@@ -23,7 +23,9 @@
         <span class="logo__mark">GA</span>
         <span>Gustave Andreani</span>
       </a>
-      <ul class="nav__links">
+
+      <!-- Desktop links -->
+      <ul class="nav__links" id="desktopNav">
         <li><a class="nav__link" href="#skills" data-i18n="nav.skills">Compétences</a></li>
         <li><a class="nav__link" href="#projects" data-i18n="nav.projects">Projets</a></li>
         <li><a class="nav__link" href="#pricing" data-i18n="nav.pricing">Tarifs</a></li>
@@ -31,7 +33,28 @@
         <li><a class="nav__link" href="#education" data-i18n="nav.education">Éducation</a></li>
         <li><a class="nav__link" href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
+
+      <!-- Burger (mobile only) -->
+      <button class="burger btn icon ripple" id="burger"
+        aria-label="Ouvrir le menu"
+        aria-controls="mobileMenu"
+        aria-expanded="false">
+        <!-- simple icon -->
+        ☰
+      </button>
     </nav>
+
+    <!-- Mobile menu panel -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <ul class="mobile-menu__links">
+        <li><a class="mobile-link" href="#skills" data-i18n="nav.skills">Compétences</a></li>
+        <li><a class="mobile-link" href="#projects" data-i18n="nav.projects">Projets</a></li>
+        <li><a class="mobile-link" href="#pricing" data-i18n="nav.pricing">Tarifs</a></li>
+        <li><a class="mobile-link" href="#experience" data-i18n="nav.experience">Expérience</a></li>
+        <li><a class="mobile-link" href="#education" data-i18n="nav.education">Éducation</a></li>
+        <li><a class="mobile-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+    </div>
   </header>
 
   <!-- Hero -->
@@ -57,7 +80,6 @@
     <div class="hero__media reveal">
       <div class="photo-card">
         <div class="photo-card__frame">
-          <!-- Remplace par ton image -->
           <img src="images/gustave.png" alt="Gustave Andreani" class="profile-rect">
         </div>
       </div>
@@ -103,6 +125,7 @@
     <div class="container">
       <header class="section__head">
         <h2 class="section__title" data-i18n="projects.title">Projets</h2>
+        <p class="section__kicker" data-i18n="projects.kicker">Une sélection cohérente, animée et élégante.</p>
       </header>
 
       <div class="grid three">
@@ -184,7 +207,6 @@
       </header>
 
       <div class="pricing-grid">
-        <!-- Vitrine -->
         <article class="price-card reveal">
           <div class="badge" data-i18n="pricing.basic.badge">Idéal pour débuter</div>
           <h3 class="price-title" data-i18n="pricing.basic.title">Site vitrine</h3>
@@ -196,10 +218,9 @@
             <li data-i18n="pricing.basic.f4">Formulaire de contact</li>
             <li data-i18n="pricing.basic.f5">Livraison rapide</li>
           </ul>
-          <a href="#contact" class="btn primary ripple" data-i18n="pricing.cta">Demander un devis</a>
+          <a href="#contact" class="btn primary ripple stretch" data-i18n="pricing.cta">Demander un devis</a>
         </article>
 
-        <!-- Intermédiaire -->
         <article class="price-card highlight reveal">
           <div class="badge" data-i18n="pricing.std.badge">Populaire</div>
           <h3 class="price-title" data-i18n="pricing.std.title">Site dynamique</h3>
@@ -211,10 +232,9 @@
             <li data-i18n="pricing.std.f4">SEO de base</li>
             <li data-i18n="pricing.std.f5">Support à la mise en ligne</li>
           </ul>
-          <a href="#contact" class="btn primary ripple" data-i18n="pricing.cta">Demander un devis</a>
+          <a href="#contact" class="btn primary ripple stretch" data-i18n="pricing.cta">Demander un devis</a>
         </article>
 
-        <!-- E-commerce -->
         <article class="price-card reveal">
           <div class="badge" data-i18n="pricing.pro.badge">Marques & boutiques</div>
           <h3 class="price-title" data-i18n="pricing.pro.title">E-commerce</h3>
@@ -222,14 +242,13 @@
           <ul class="features">
             <li data-i18n="pricing.pro.f1">Catalogue & fiches produits</li>
             <li data-i18n="pricing.pro.f2">Style premium & motion</li>
-            <li data-i18n="pricing.pro.f3">Tunnel de contact/commande</li>
+            <li data-i18n="pricing.pro.f3">Contact/commande</li>
             <li data-i18n="pricing.pro.f4">Intégration CMS/Shopify (option)</li>
             <li data-i18n="pricing.pro.f5">Formation prise en main</li>
           </ul>
-          <a href="#contact" class="btn primary ripple" data-i18n="pricing.cta">Demander un devis</a>
+          <a href="#contact" class="btn primary ripple stretch" data-i18n="pricing.cta">Demander un devis</a>
         </article>
 
-        <!-- Maintenance -->
         <article class="price-card reveal">
           <div class="badge" data-i18n="pricing.maint.badge">Option</div>
           <h3 class="price-title" data-i18n="pricing.maint.title">Maintenance</h3>
@@ -240,7 +259,7 @@
             <li data-i18n="pricing.maint.f3">Suivi performance</li>
             <li data-i18n="pricing.maint.f4">Aide contenu</li>
           </ul>
-          <a href="#contact" class="btn ghost ripple" data-i18n="pricing.contact">Parler du besoin</a>
+          <a href="#contact" class="btn ghost ripple stretch" data-i18n="pricing.contact">Parler du besoin</a>
         </article>
       </div>
 
@@ -323,7 +342,7 @@
           <li><a href="tel:+33637612786">06 37 61 27 86</a></li>
           <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
         </ul>
-        <p class="small" data-i18n="contact.note">A votre disposition, a n'importe quelle heure, n'importe quel jour.</p>
+        <p class="small" data-i18n="contact.note">Disponible pour missions et freelance.</p>
       </div>
 
       <form class="form reveal" onsubmit="event.preventDefault()">
@@ -395,7 +414,7 @@
         "pricing.std.f1":"Carrousels, galeries, effets","pricing.std.f2":"Pages supplémentaires","pricing.std.f3":"Optimisation performance","pricing.std.f4":"SEO de base","pricing.std.f5":"Support à la mise en ligne",
 
         "pricing.pro.badge":"Marques & boutiques","pricing.pro.title":"E-commerce","pricing.pro.price":"1 800–3 500 €+",
-        "pricing.pro.f1":"Catalogue & fiches produits","pricing.pro.f2":"Style premium & motion","pricing.pro.f3":"Tunnel de contact/commande","pricing.pro.f4":"Intégration CMS/Shopify (option)","pricing.pro.f5":"Formation prise en main",
+        "pricing.pro.f1":"Catalogue & fiches produits","pricing.pro.f2":"Style premium & motion","pricing.pro.f3":"Contact/commande","pricing.pro.f4":"Intégration CMS/Shopify (option)","pricing.pro.f5":"Formation prise en main",
 
         "pricing.maint.badge":"Option","pricing.maint.title":"Maintenance","pricing.maint.price":"50–100 €/mois",
         "pricing.maint.f1":"Mises à jour & sauvegardes","pricing.maint.f2":"Corrections mineures","pricing.maint.f3":"Suivi performance","pricing.maint.f4":"Aide contenu",
@@ -405,7 +424,7 @@
 
         "exp.title":"Expérience","exp.kicker":"Stages & missions",
         "edu.title":"Éducation","edu.kicker":"Parcours & certifications",
-        "contact.title":"Contact","contact.note":"A votre disposition, a n'importe quelle heure, n'importe quel jour.",
+        "contact.title":"Contact","contact.note":"Disponible pour missions et freelance.",
         "form.name":"Nom","form.message":"Message","form.send":"Envoyer"
       },
       en: {
@@ -428,7 +447,7 @@
         "pricing.std.f1":"Carousels, galleries, effects","pricing.std.f2":"Extra pages","pricing.std.f3":"Performance optimization","pricing.std.f4":"Basic SEO","pricing.std.f5":"Launch support",
 
         "pricing.pro.badge":"Brands & shops","pricing.pro.title":"E-commerce","pricing.pro.price":"€1,800–€3,500+",
-        "pricing.pro.f1":"Catalog & product pages","pricing.pro.f2":"Premium style & motion","pricing.pro.f3":"Contact / order flow","pricing.pro.f4":"CMS/Shopify integration (option)","pricing.pro.f5":"Handover training",
+        "pricing.pro.f1":"Catalog & product pages","pricing.pro.f2":"Premium style & motion","pricing.pro.f3":"Contact/order flow","pricing.pro.f4":"CMS/Shopify integration (option)","pricing.pro.f5":"Handover training",
 
         "pricing.maint.badge":"Add-on","pricing.maint.title":"Maintenance","pricing.maint.price":"€50–€100 /mo",
         "pricing.maint.f1":"Updates & backups","pricing.maint.f2":"Minor fixes","pricing.maint.f3":"Performance watch","pricing.maint.f4":"Content help",
@@ -438,7 +457,7 @@
 
         "exp.title":"Experience","exp.kicker":"Internships & missions",
         "edu.title":"Education","edu.kicker":"Path & certifications",
-        "contact.title":"Contact","contact.note":"Available at anytime, any day.",
+        "contact.title":"Contact","contact.note":"Available for missions and freelance.",
         "form.name":"Name","form.message":"Message","form.send":"Send"
       }
     };
@@ -463,7 +482,7 @@
     // Smooth scroll with sticky header offset + active link highlight
     (function smoothScrollNav(){
       const header = document.querySelector('.site-header .nav');
-      const links  = document.querySelectorAll('.nav__links a[href^="#"]');
+      const links  = [...document.querySelectorAll('.nav__links a[href^="#"], .mobile-menu__links a[href^="#"]')];
 
       function getOffsetTop(target) {
         const headerH = header?.offsetHeight || 0;
@@ -479,6 +498,8 @@
           const target = document.getElementById(id);
           if (!target) return;
           window.scrollTo({ top: getOffsetTop(target), behavior: 'smooth' });
+          // Close mobile menu after click
+          closeMenu();
         });
       });
 
@@ -487,7 +508,7 @@
         const y = window.scrollY + (header?.offsetHeight || 0) + 40;
         let current = sections[0]?.id;
         sections.forEach(s => { if (y >= s.offsetTop) current = s.id; });
-        links.forEach(l => {
+        document.querySelectorAll('.nav__links a').forEach(l => {
           const on = l.getAttribute('href') === `#${current}`;
           l.classList.toggle('is-active', on);
         });
@@ -495,6 +516,32 @@
       spy();
       window.addEventListener('scroll', spy, { passive: true });
     })();
+
+    // Burger menu logic
+    const burger = document.getElementById('burger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    function openMenu(){
+      document.body.classList.add('menu-open');
+      mobileMenu.setAttribute('aria-hidden','false');
+      burger.setAttribute('aria-expanded','true');
+    }
+    function closeMenu(){
+      document.body.classList.remove('menu-open');
+      mobileMenu.setAttribute('aria-hidden','true');
+      burger.setAttribute('aria-expanded','false');
+    }
+
+    burger.addEventListener('click', ()=>{
+      const expanded = burger.getAttribute('aria-expanded') === 'true';
+      expanded ? closeMenu() : openMenu();
+    });
+
+    // Fermer sur Escape ou resize desktop
+    window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeMenu(); });
+    window.addEventListener('resize', ()=>{
+      if (window.innerWidth > 920) closeMenu();
+    });
 
     // Ripple origin on click (for .btn.ripple)
     document.querySelectorAll('.btn.ripple').forEach(b=>{
@@ -504,6 +551,7 @@
         b.style.setProperty('--ry', (e.clientY - r.top) + 'px');
       });
     });
+    
   </script>
 </body>
 </html>
