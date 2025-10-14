@@ -35,24 +35,70 @@
       </ul>
 
       <!-- Burger (mobile only) -->
+      <!-- Burger (remplace le contenu "☰") -->
       <button class="burger btn icon ripple" id="burger"
-        aria-label="Ouvrir le menu"
-        aria-controls="mobileMenu"
-        aria-expanded="false">
-        <!-- simple icon -->
-        ☰
+        aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">
+        <span class="line"></span><span class="line"></span><span class="line"></span>
       </button>
     </nav>
 
     <!-- Mobile menu panel -->
     <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
       <ul class="mobile-menu__links">
-        <li><a class="mobile-link" href="#skills" data-i18n="nav.skills">Compétences</a></li>
-        <li><a class="mobile-link" href="#projects" data-i18n="nav.projects">Projets</a></li>
-        <li><a class="mobile-link" href="#pricing" data-i18n="nav.pricing">Tarifs</a></li>
-        <li><a class="mobile-link" href="#experience" data-i18n="nav.experience">Expérience</a></li>
-        <li><a class="mobile-link" href="#education" data-i18n="nav.education">Éducation</a></li>
-        <li><a class="mobile-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li>
+          <a class="mobile-link" href="#skills">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="label" data-i18n="nav.skills">Compétences</span>
+            <span class="chev" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-link" href="#projects">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM9 7v10M15 7v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="label" data-i18n="nav.projects">Projets</span>
+            <span class="chev" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-link" href="#pricing">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M6 6h12v12H6zM8 10h8M8 14h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="label" data-i18n="nav.pricing">Tarifs</span>
+            <span class="chev" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-link" href="#experience">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="label" data-i18n="nav.experience">Expérience</span>
+            <span class="chev" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-link" href="#education">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4-9-4zm2 5v3l7 3 7-3v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="label" data-i18n="nav.education">Éducation</span>
+            <span class="chev" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a class="mobile-link" href="#contact">
+            <span class="ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM7 8h10M7 12h10M7 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </span>
+            <span class="label" data-i18n="nav.contact">Contact</span>
+            <span class="chev" aria-hidden="true">›</span>
+          </a>
+        </li>
       </ul>
     </div>
   </header>
@@ -551,6 +597,9 @@
         b.style.setProperty('--ry', (e.clientY - r.top) + 'px');
       });
     });
+    function openMenu(){ /* ...existant... */ burger.classList.add('open'); }
+    function closeMenu(){ /* ...existant... */ burger.classList.remove('open'); }
+
     
   </script>
 </body>
