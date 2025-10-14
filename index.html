@@ -7,25 +7,24 @@
   <meta name="description" content="Front-end Developer & Digital Product Designer — portfolio de Gustave Andreani." />
   <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 
-  <!-- Toolbar (reste au-dessus du menu mobile) -->
+  <!-- Toolbar (reste visible partout) -->
   <div class="toolbar">
-    <button id="themeToggle" class="btn icon ripple" aria-label="Toggle theme">🌓</button>
-    <button id="langToggle" class="btn ghost ripple" aria-label="Toggle language">FR / EN</button>
+    <button id="themeToggle" class="btn icon ripple" aria-label="Basculer thème">🌓</button>
+    <button id="langToggle" class="btn ghost ripple" aria-label="Basculer langue">FR / EN</button>
   </div>
 
-  <!-- Header / Nav -->
+  <!-- Header / Nav (entièrement masqué sur mobile via CSS) -->
   <header class="site-header">
     <nav class="nav container">
       <a href="#hero" class="logo">
         <span class="logo__mark">GA</span>
         <span>Gustave Andreani</span>
       </a>
-
-      <!-- Desktop links -->
-      <ul class="nav__links" id="desktopNav">
+      <ul class="nav__links">
         <li><a class="nav__link" href="#skills" data-i18n="nav.skills">Compétences</a></li>
         <li><a class="nav__link" href="#projects" data-i18n="nav.projects">Projets</a></li>
         <li><a class="nav__link" href="#pricing" data-i18n="nav.pricing">Tarifs</a></li>
@@ -33,74 +32,7 @@
         <li><a class="nav__link" href="#education" data-i18n="nav.education">Éducation</a></li>
         <li><a class="nav__link" href="#contact" data-i18n="nav.contact">Contact</a></li>
       </ul>
-
-      <!-- Burger (mobile only) -->
-      <!-- Burger (remplace le contenu "☰") -->
-      <button class="burger btn icon ripple" id="burger"
-        aria-label="Ouvrir le menu" aria-controls="mobileMenu" aria-expanded="false">
-        <span class="line"></span><span class="line"></span><span class="line"></span>
-      </button>
     </nav>
-
-    <!-- Mobile menu panel -->
-    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
-      <ul class="mobile-menu__links">
-        <li>
-          <a class="mobile-link" href="#skills">
-            <span class="ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <span class="label" data-i18n="nav.skills">Compétences</span>
-            <span class="chev" aria-hidden="true">›</span>
-          </a>
-        </li>
-        <li>
-          <a class="mobile-link" href="#projects">
-            <span class="ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 7h16v10H4zM9 7v10M15 7v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <span class="label" data-i18n="nav.projects">Projets</span>
-            <span class="chev" aria-hidden="true">›</span>
-          </a>
-        </li>
-        <li>
-          <a class="mobile-link" href="#pricing">
-            <span class="ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M6 6h12v12H6zM8 10h8M8 14h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <span class="label" data-i18n="nav.pricing">Tarifs</span>
-            <span class="chev" aria-hidden="true">›</span>
-          </a>
-        </li>
-        <li>
-          <a class="mobile-link" href="#experience">
-            <span class="ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 12h16M12 4v16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <span class="label" data-i18n="nav.experience">Expérience</span>
-            <span class="chev" aria-hidden="true">›</span>
-          </a>
-        </li>
-        <li>
-          <a class="mobile-link" href="#education">
-            <span class="ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4-9-4zm2 5v3l7 3 7-3v-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <span class="label" data-i18n="nav.education">Éducation</span>
-            <span class="chev" aria-hidden="true">›</span>
-          </a>
-        </li>
-        <li>
-          <a class="mobile-link" href="#contact">
-            <span class="ico" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM7 8h10M7 12h10M7 16h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
-            </span>
-            <span class="label" data-i18n="nav.contact">Contact</span>
-            <span class="chev" aria-hidden="true">›</span>
-          </a>
-        </li>
-      </ul>
-    </div>
   </header>
 
   <!-- Hero -->
@@ -126,7 +58,8 @@
     <div class="hero__media reveal">
       <div class="photo-card">
         <div class="photo-card__frame">
-          <img src="images/gustave.png" alt="Gustave Andreani" class="profile-rect">
+          <!-- Remplace par ton image rectangulaire 4/5 -->
+          <img src="images/gustave.png"Gustave Andreani" class="profile-rect">
         </div>
       </div>
     </div>
@@ -144,23 +77,17 @@
         <article class="skill reveal">
           <h3>Front-end</h3>
           <p class="small">HTML, CSS (Grid/Flex), JS (ES6+), Accessibilité</p>
-          <ul class="tags">
-            <li>Responsive</li><li>Animations</li><li>Performance</li>
-          </ul>
+          <ul class="tags"><li>Responsive</li><li>Animations</li><li>Performance</li></ul>
         </article>
         <article class="skill reveal">
           <h3>Design</h3>
           <p class="small">Wireframes, UI kits, Systèmes de design</p>
-          <ul class="tags">
-            <li>Figma</li><li>Procreate</li><li>Protos interactifs</li>
-          </ul>
+          <ul class="tags"><li>Figma</li><li>Procreate</li><li>Protos interactifs</li></ul>
         </article>
         <article class="skill reveal">
           <h3>Workflow</h3>
           <p class="small">Composants réutilisables, bonnes pratiques, QA</p>
-          <ul class="tags">
-            <li>SEO</li><li>Clean code</li><li>Docs</li>
-          </ul>
+          <ul class="tags"><li>SEO</li><li>Clean code</li><li>Docs</li></ul>
         </article>
       </div>
     </div>
@@ -175,7 +102,6 @@
       </header>
 
       <div class="grid three">
-        <!-- Aurora Boutique -->
         <article class="card project reveal">
           <div class="card__media">
             <img src="aurora/images/aurora-homepage.png" alt="Aurora Boutique Homepage">
@@ -186,8 +112,6 @@
             <a href="aurora-index.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
           </div>
         </article>
-
-        <!-- Tempo Fitness -->
         <article class="card project reveal">
           <div class="card__media">
             <img src="tempo_fitness/images/tempo-homepage.png" alt="Tempo Fitness Mockup">
@@ -198,8 +122,6 @@
             <a href="tempo-fitness.html" class="btn text ripple" data-i18n="projects.view">Voir</a>
           </div>
         </article>
-
-        <!-- Voyageur Stays -->
         <article class="card project reveal">
           <div class="card__media">
             <img src="voyageur_stays/images/homepage_voyageur.png" alt="Voyageur Stays" />
@@ -427,47 +349,43 @@
     }, { threshold: 0.12 });
     document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-    // Theme toggle (dark/light)
+    // Theme toggle (dark/light) — animation douce
     const themeBtn = document.getElementById('themeToggle');
     const root = document.documentElement;
     const savedTheme = localStorage.getItem('theme');
     if (savedTheme) root.setAttribute('data-theme', savedTheme);
     themeBtn.addEventListener('click', () => {
+      document.body.classList.add('theme-smooth'); // active les transitions
       const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       root.setAttribute('data-theme', next);
       localStorage.setItem('theme', next);
+      setTimeout(()=>document.body.classList.remove('theme-smooth'), 500);
     });
 
-    // i18n strings
+    // i18n minimal
     const I18N = {
       fr: {
         "nav.skills":"Compétences","nav.projects":"Projets","nav.pricing":"Tarifs","nav.experience":"Expérience","nav.education":"Éducation","nav.contact":"Contact",
         "hero.title":"Front-end Developer & Digital Product Designer",
         "hero.subtitle":"Je conçois des sites B2C élégants avec des animations fluides, en écoutant vos besoins.",
-        "cta.viewWork":"Voir mes projets","cta.contact":"Me contacter","cta.pricing":"Voir les tarifs",
+        "cta.viewWork":"Voir mes projets","cta.pricing":"Voir les tarifs",
         "skills.title":"Compétences","skills.kicker":"Du prototype au site animé, prêt à convertir.",
         "projects.title":"Projets","projects.kicker":"Une sélection cohérente, animée et élégante.",
         "projects.aurora.text":"E-commerce minimal pour prêt-à-porter féminin, avec carrousel plein écran et animations.",
         "projects.tempo.text":"Site de club (bleu électrique), planning hebdo et offres d’adhésion.",
         "projects.voyageur.text":"Agence de voyages luxe, héros carrousel + formulaire d’inquiry.",
         "projects.view":"Voir",
-
         "pricing.title":"Tarifs","pricing.kicker":"Des offres claires, adaptées à votre projet.",
         "pricing.basic.badge":"Idéal pour débuter","pricing.basic.title":"Site vitrine","pricing.basic.price":"400–900 €",
         "pricing.basic.f1":"1–3 pages","pricing.basic.f2":"Design personnalisé","pricing.basic.f3":"Responsive & animations","pricing.basic.f4":"Formulaire de contact","pricing.basic.f5":"Livraison rapide",
-
         "pricing.std.badge":"Populaire","pricing.std.title":"Site dynamique","pricing.std.price":"900–1 600 €",
         "pricing.std.f1":"Carrousels, galeries, effets","pricing.std.f2":"Pages supplémentaires","pricing.std.f3":"Optimisation performance","pricing.std.f4":"SEO de base","pricing.std.f5":"Support à la mise en ligne",
-
         "pricing.pro.badge":"Marques & boutiques","pricing.pro.title":"E-commerce","pricing.pro.price":"1 800–3 500 €+",
         "pricing.pro.f1":"Catalogue & fiches produits","pricing.pro.f2":"Style premium & motion","pricing.pro.f3":"Contact/commande","pricing.pro.f4":"Intégration CMS/Shopify (option)","pricing.pro.f5":"Formation prise en main",
-
         "pricing.maint.badge":"Option","pricing.maint.title":"Maintenance","pricing.maint.price":"50–100 €/mois",
         "pricing.maint.f1":"Mises à jour & sauvegardes","pricing.maint.f2":"Corrections mineures","pricing.maint.f3":"Suivi performance","pricing.maint.f4":"Aide contenu",
-
         "pricing.cta":"Demander un devis","pricing.contact":"Parler du besoin",
         "pricing.note":"Tarifs indicatifs — un devis précis est établi selon la complexité, le contenu et les délais.",
-
         "exp.title":"Expérience","exp.kicker":"Stages & missions",
         "edu.title":"Éducation","edu.kicker":"Parcours & certifications",
         "contact.title":"Contact","contact.note":"Disponible pour missions et freelance.",
@@ -477,30 +395,24 @@
         "nav.skills":"Skills","nav.projects":"Projects","nav.pricing":"Pricing","nav.experience":"Experience","nav.education":"Education","nav.contact":"Contact",
         "hero.title":"Front-end Developer & Digital Product Designer",
         "hero.subtitle":"I craft elegant B2C websites with seamless motion, always listening to client needs.",
-        "cta.viewWork":"View Work","cta.contact":"Contact Me","cta.pricing":"View Pricing",
+        "cta.viewWork":"View Work","cta.pricing":"View Pricing",
         "skills.title":"Skills","skills.kicker":"From prototype to animated site, built to convert.",
         "projects.title":"Projects","projects.kicker":"A cohesive, animated, elegant selection.",
         "projects.aurora.text":"Minimal womenswear e-commerce with full-bleed carousel and motion.",
         "projects.tempo.text":"Energetic club site (electric blue), weekly schedule and memberships.",
         "projects.voyageur.text":"Luxury travel agency with hero carousel and inquiry form.",
         "projects.view":"View",
-
         "pricing.title":"Pricing","pricing.kicker":"Clear packages tailored to your project.",
         "pricing.basic.badge":"Great to start","pricing.basic.title":"Showcase site","pricing.basic.price":"€400–€900",
         "pricing.basic.f1":"1–3 pages","pricing.basic.f2":"Custom design","pricing.basic.f3":"Responsive & animations","pricing.basic.f4":"Contact form","pricing.basic.f5":"Fast delivery",
-
         "pricing.std.badge":"Popular","pricing.std.title":"Dynamic site","pricing.std.price":"€900–€1,600",
         "pricing.std.f1":"Carousels, galleries, effects","pricing.std.f2":"Extra pages","pricing.std.f3":"Performance optimization","pricing.std.f4":"Basic SEO","pricing.std.f5":"Launch support",
-
         "pricing.pro.badge":"Brands & shops","pricing.pro.title":"E-commerce","pricing.pro.price":"€1,800–€3,500+",
-        "pricing.pro.f1":"Catalog & product pages","pricing.pro.f2":"Premium style & motion","pricing.pro.f3":"Contact/order flow","pricing.pro.f4":"CMS/Shopify integration (option)","pricing.pro.f5":"Handover training",
-
+        "pricing.pro.f1":"Catalog & product pages","pricing.pro.f2":"Premium style & motion","pricing.pro.f3":"Contact / order flow","pricing.pro.f4":"CMS/Shopify integration (option)","pricing.pro.f5":"Handover training",
         "pricing.maint.badge":"Add-on","pricing.maint.title":"Maintenance","pricing.maint.price":"€50–€100 /mo",
         "pricing.maint.f1":"Updates & backups","pricing.maint.f2":"Minor fixes","pricing.maint.f3":"Performance watch","pricing.maint.f4":"Content help",
-
         "pricing.cta":"Request a quote","pricing.contact":"Discuss needs",
         "pricing.note":"Indicative ranges — final quote depends on complexity, content and timeline.",
-
         "exp.title":"Experience","exp.kicker":"Internships & missions",
         "edu.title":"Education","edu.kicker":"Path & certifications",
         "contact.title":"Contact","contact.note":"Available for missions and freelance.",
@@ -508,7 +420,6 @@
       }
     };
 
-    // Language toggle
     const langBtn = document.getElementById('langToggle');
     const setLang = (lang) => {
       document.documentElement.lang = lang === 'en' ? 'en' : 'fr';
@@ -518,89 +429,15 @@
       });
       localStorage.setItem('lang', lang);
     };
-    const savedLang = localStorage.getItem('lang') || 'fr';
-    setLang(savedLang);
+    setLang(localStorage.getItem('lang') || 'fr');
     langBtn.addEventListener('click', () => {
       const next = (document.documentElement.lang === 'fr') ? 'en' : 'fr';
       setLang(next);
     });
-
-    // Smooth scroll with sticky header offset + active link highlight
-    (function smoothScrollNav(){
-      const header = document.querySelector('.site-header .nav');
-      const links  = [...document.querySelectorAll('.nav__links a[href^="#"], .mobile-menu__links a[href^="#"]')];
-
-      function getOffsetTop(target) {
-        const headerH = header?.offsetHeight || 0;
-        const rect = target.getBoundingClientRect();
-        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-        return rect.top + scrollTop - (headerH + 12);
-      }
-
-      links.forEach(a => {
-        a.addEventListener('click', (e) => {
-          e.preventDefault();
-          const id = a.getAttribute('href').slice(1);
-          const target = document.getElementById(id);
-          if (!target) return;
-          window.scrollTo({ top: getOffsetTop(target), behavior: 'smooth' });
-          // Close mobile menu after click
-          closeMenu();
-        });
-      });
-
-      const sections = [...document.querySelectorAll('section[id]')];
-      const spy = () => {
-        const y = window.scrollY + (header?.offsetHeight || 0) + 40;
-        let current = sections[0]?.id;
-        sections.forEach(s => { if (y >= s.offsetTop) current = s.id; });
-        document.querySelectorAll('.nav__links a').forEach(l => {
-          const on = l.getAttribute('href') === `#${current}`;
-          l.classList.toggle('is-active', on);
-        });
-      };
-      spy();
-      window.addEventListener('scroll', spy, { passive: true });
-    })();
-
-    // Burger menu logic
-    const burger = document.getElementById('burger');
-    const mobileMenu = document.getElementById('mobileMenu');
-
-    function openMenu(){
-      document.body.classList.add('menu-open');
-      mobileMenu.setAttribute('aria-hidden','false');
-      burger.setAttribute('aria-expanded','true');
-    }
-    function closeMenu(){
-      document.body.classList.remove('menu-open');
-      mobileMenu.setAttribute('aria-hidden','true');
-      burger.setAttribute('aria-expanded','false');
-    }
-
-    burger.addEventListener('click', ()=>{
-      const expanded = burger.getAttribute('aria-expanded') === 'true';
-      expanded ? closeMenu() : openMenu();
-    });
-
-    // Fermer sur Escape ou resize desktop
-    window.addEventListener('keydown', (e)=>{ if(e.key==='Escape') closeMenu(); });
-    window.addEventListener('resize', ()=>{
-      if (window.innerWidth > 920) closeMenu();
-    });
-
-    // Ripple origin on click (for .btn.ripple)
-    document.querySelectorAll('.btn.ripple').forEach(b=>{
-      b.addEventListener('pointerdown', (e)=>{
-        const r = b.getBoundingClientRect();
-        b.style.setProperty('--rx', (e.clientX - r.left) + 'px');
-        b.style.setProperty('--ry', (e.clientY - r.top) + 'px');
-      });
-    });
-    function openMenu(){ /* ...existant... */ burger.classList.add('open'); }
-    function closeMenu(){ /* ...existant... */ burger.classList.remove('open'); }
-
-    
   </script>
 </body>
 </html>
+
+
+
+
