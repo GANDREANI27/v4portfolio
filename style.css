@@ -393,36 +393,4 @@ header, .nav, .mobile-menu { max-width: 100vw; overflow-x: hidden; }
   .burger { display: inline-grid; }
 }
 
-/* 1) Anti-FLASH & anti-bullets */
-.nav__links,
-.mobile-menu__links { list-style: none; margin: 0; padding: 0; }
-header, .nav, .mobile-menu { max-width: 100vw; overflow-x: hidden; }
-
-/* 2) Menu mobile caché par défaut sans "display:none" (anime possible) */
-.mobile-menu[aria-hidden="true"]{
-  visibility: hidden;
-  opacity: 0;
-  transform: translateY(-16px);
-  pointer-events: none;
-  max-height: 0;
-}
-.menu-open .mobile-menu[aria-hidden="false"]{
-  visibility: visible;
-  opacity: 1;
-  transform: translateY(0);
-  pointer-events: auto;
-  max-height: 70vh;           /* garde la transition */
-}
-
-/* 3) Sécurité supplémentaire sur très grand écran */
-@media (min-width: 921px){
-  .mobile-menu { display: none !important; }
-}
-
-/* 4) Le bouton burger uniquement en mobile */
-@media (max-width: 920px){
-  .nav__links { display: none; }
-  .burger { display: inline-grid; }
-}
-
 
